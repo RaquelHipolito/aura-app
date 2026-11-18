@@ -200,7 +200,7 @@
       if(window.clarity) clarity('event', 'feedback_submitted');
 
       // Optional: POST to Formspree — replace ACTION_URL with your Formspree endpoint
-      const ACTION_URL = 'https://formspree.io/f/REPLACE_ME';
+      const ACTION_URL = 'https://formspree.io/f/meagklyo';
       if(!ACTION_URL.includes('REPLACE_ME')) {
         fetch(ACTION_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload) }).catch(()=>{});
       }
